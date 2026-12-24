@@ -6,8 +6,8 @@
     "npm:@supabase/supabase-js@2.111.0": "2.111.0",
     "npm:deno@^2.9.4": "2.9.4",
     "npm:supabase@2.110.0": "2.110.0",
-    "npm:zod@4.4.3": "4.4.3",
-    "npm:zod@^4.4.3": "4.4.3"
+    "npm:zod@4.6.6": "4.6.6",
+    "npm:zod@^4.6.6": "4.6.6"
   },
   "npm": {
     "@deno/darwin-arm64@2.9.4": {
@@ -199,22 +199,22 @@
     "tslib@2.8.1": {
       "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
     },
-    "zod@4.4.3": {
-      "integrity": "sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ=="
+    "zod@4.6.6": {
+      "integrity": "sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA=="
     }
   },
   "workspace": {
     "dependencies": [
       "npm:@supabase/server@1.4.1",
       "npm:@supabase/supabase-js@2.111.0",
-      "npm:zod@4.4.3"
+      "npm:zod@4.6.6"
     ],
     "packageJson": {
       "dependencies": [
         "npm:@supabase/server@^1.4.1",
         "npm:deno@^2.9.4",
         "npm:supabase@2.110.0",
-        "npm:zod@^4.4.3"
+        "npm:zod@^4.6.6"
       ]
     }
   }
